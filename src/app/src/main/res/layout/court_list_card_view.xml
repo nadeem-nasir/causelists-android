@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?><!--<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"--><!--android:layout_width="match_parent"--><!--android:layout_height="match_parent"--><!--android:orientation="vertical">-->
+
+<android.support.v7.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cv_update_court"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:elevation="5dp"
+    card_view:cardBackgroundColor="#E60B30"
+    card_view:cardCornerRadius="10dp"
+    card_view:contentPadding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:weightSum="1">
+
+            <TextView
+                android:id="@+id/tv_court_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:text="client name"
+                android:textColor="@color/text_white"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tv_city_court_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_court_name"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:visibility="gone"
+                android:text="court city"
+                android:textColor="@color/text_white"
+                android:textSize="20sp" />
+
+
+            <ProgressBar
+                android:id="@+id/bp_delete_todo"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+
+            <ImageButton
+
+                android:id="@+id/ib_court_delete"
+                android:layout_width="25dp"
+                android:layout_height="30dp"
+                android:layout_alignParentRight="true"
+                android:layout_gravity="right"
+                android:background="@drawable/delete" />
+
+            <Button
+                android:id="@+id/tv_change_passord"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_alignParentRight="true"
+                android:layout_below="@+id/tv_court_name"
+                android:layout_marginTop="10dp"
+                android:background="@color/btn_red"
+                android:padding="4dp"
+                android:text="Change Password"
+                android:textColor="@color/text_white"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tv_court_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_court_name"
+
+            android:text="Islambad"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/ll_for_client"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:weightSum="4">
+
+
+            <Button
+                android:id="@+id/btn_create_dept"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:background="@drawable/btn_search"
+                android:text="Create Dept"
+                android:textColor="@color/text_white"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btn_view_dept"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_search"
+                android:gravity="center"
+                android:text="View Dept"
+                android:textColor="@color/text_white"
+                android:textSize="12sp"
+                android:visibility="visible" />
+
+            <Button
+                android:id="@+id/btn_create_sechudle"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_search"
+                android:text="Create Schedule"
+                android:textColor="@color/text_white"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btn_view_schudle"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_search"
+                android:gravity="center"
+                android:text="View Schedule"
+                android:textColor="@color/text_white"
+                android:textSize="12sp" />
+
+
+        </LinearLayout>
+    </LinearLayout>
+</android.support.v7.widget.CardView>

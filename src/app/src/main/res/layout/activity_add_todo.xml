@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/main_action_bar" />
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/main_title_background"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/my_text"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="@dimen/custom_margin_top"
+                android:text="Add Todo"
+                android:textColor="@color/text_white"
+                android:textSize="20sp" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_todo_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ti_next_date"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_todo_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Todo name (Required)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_todo_desp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ti_todo_name"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_todo_desp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Todo description (Optional)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_todo_date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ti_todo_desp"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_todo_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Reminder date (Optional)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <Button
+
+                android:id="@+id/btn_todo_save"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@id/ti_todo_date"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/add_course_save_button"
+                android:text="Save todo"
+                android:textColor="@color/text_white" />
+
+            <ProgressBar
+                android:id="@+id/bp_todo_show"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+    </LinearLayout>
+
+</ScrollView>

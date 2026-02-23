@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cv_update_court"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:elevation="5dp"
+    card_view:cardBackgroundColor="#E60B30"
+    card_view:cardCornerRadius="10dp"
+    card_view:contentPadding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+
+
+            >
+
+            <TextView
+                android:id="@+id/tv_org_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Islambad"
+                android:textColor="@color/text_white"
+                android:textSize="20sp"
+                 />
+            <Button
+
+                android:id="@+id/btn_join_org"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@+id/tv_org_name"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/add_course_save_button"
+                android:text="Join"
+                android:textSize="20sp"
+                android:textColor="@color/text_white"
+                />
+
+
+
+            <ImageButton
+
+                android:id="@+id/ib_court_delete"
+                android:layout_width="35dp"
+                android:layout_height="30dp"
+                android:layout_alignParentRight="true"
+                android:layout_gravity="right"
+                android:background="@drawable/delete" />
+            <ProgressBar
+                android:id="@+id/bp_profile_show"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center_vertical|center_horizontal"
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+
+        </RelativeLayout>
+    </LinearLayout>
+</android.support.v7.widget.CardView>

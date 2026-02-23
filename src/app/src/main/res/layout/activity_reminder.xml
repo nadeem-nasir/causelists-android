@@ -1,0 +1,61 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.ExtraStuff.HistoryActivity"
+    android:background="@color/text_white"
+
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:weightSum="100"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+    <include layout="@layout/main_action_bar"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/main_title_background"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/custom_margin_top"
+            android:text="Reminder List"
+            android:layout_marginTop="@dimen/custom_margin_top"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/twenty_margin" />
+        <ImageView
+            android:layout_centerVertical="true"
+            android:layout_alignParentRight="true"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:src="@drawable/add_course"
+
+            />
+    </RelativeLayout>
+
+    <android.support.v7.widget.RecyclerView
+
+        android:id="@+id/rv_reminder"
+        android:layout_weight="80"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        />
+    <Button
+        android:layout_weight="20"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/add_course_save_button"
+        android:textColor="@color/text_white"
+        android:layout_marginBottom="20dp"
+        android:layout_marginLeft="10dp"
+        android:text="Delete all"
+        />
+
+</LinearLayout>
+</LinearLayout>

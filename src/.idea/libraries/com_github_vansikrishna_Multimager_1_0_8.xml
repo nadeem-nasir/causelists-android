@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="com.github.vansikrishna:Multimager-1.0.8">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/Multimager-1.0.8.aar/344c61867cfcef2bc5ebf76ab7bca948/jars/libs/picasso-2.5.2.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/Multimager-1.0.8.aar/344c61867cfcef2bc5ebf76ab7bca948/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/Multimager-1.0.8.aar/344c61867cfcef2bc5ebf76ab7bca948/res" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

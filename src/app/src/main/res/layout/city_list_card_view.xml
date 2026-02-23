@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/city_card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    card_view:cardBackgroundColor="#E60B30"
+    card_view:cardCornerRadius="10dp"
+    card_view:contentPadding="10dp">
+
+    <RelativeLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tv_city_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:text="Islambad"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/bp_delete_city"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="#FFF"
+            android:elevation="5dp"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/circular_progress_bar"
+            android:visibility="gone" />
+
+
+        <TextView
+            android:id="@+id/tv_card_city_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_city_id"
+            android:layout_weight="1"
+            android:text="City Name"
+            android:textColor="@color/text_white"
+            android:textSize="20sp" />
+
+
+        <ImageButton
+
+            android:id="@+id/ib_city_delete"
+            android:layout_width="25dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:background="@drawable/delete" />
+
+        <Button
+            android:id="@+id/btn_send_notification"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/tv_card_city_name"
+            android:background="@drawable/btn_search"
+            android:text="@string/send_notification"
+            android:textColor="@color/text_white"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+
+        <!--android:layout_below="@id/tv_city_id"-->
+
+        <TextView
+
+            android:id="@+id/tv_sortid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_card_city_name"
+            android:text="Islambad"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+
+            />
+    </RelativeLayout>
+</android.support.v7.widget.CardView>

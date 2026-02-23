@@ -1,0 +1,204 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/two"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.causelist.pak.causelistapp.Fragments.CaseDetails">
+
+    <LinearLayout
+        android:id="@+id/case_main_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/main_dept"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/et_court_name"
+            android:background="@drawable/text_field_field"
+            android:visibility="gone">
+
+
+            <EditText
+                android:id="@+id/et_case_court_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:focusable="false"
+                android:hint="Court Name"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingLeft="@dimen/padding"
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+
+            <Spinner
+                android:id="@+id/sp_court_name"
+                android:layout_width="30dp"
+                android:layout_height="50dp"
+                android:layout_marginRight="10dp"
+                android:backgroundTint="@color/text_black"
+                android:paddingLeft="5dp"
+
+                />
+
+
+        </LinearLayout>
+
+        <AutoCompleteTextView
+            android:id="@+id/act_case_court_name"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:layout_weight="1"
+            android:background="@drawable/text_field_field"
+            android:hint="Court Name (Optional)"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingLeft="@dimen/padding"
+            android:textColorHint="@color/text_black"
+            android:textCursorDrawable="@null"
+            android:textSize="@dimen/login_email_textsize" />
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ProgressBar
+                android:id="@+id/bp_case_court_show"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/t_input_one"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/bp_case_court_show"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_case_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Case name (Required)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/t_input_two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/t_input_one"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_case_desp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Case description (Optional)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/t_input_three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/t_input_two"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_case_proceding"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Case proceeding (Optional)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/t_input_four"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/t_input_three"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_case_shelf_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Case shelf number (Optional)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <Button
+                android:id="@+id/btn_case_details"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@id/t_input_four"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/add_course_save_button"
+                android:text="Next step"
+                android:textColor="@color/text_white"
+                android:textSize="@dimen/login_text_sixteen" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+</ScrollView>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="20dp"
+    android:layout_marginRight="20dp"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/alert_btn_update"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@android:color/transparent"
+        android:text="@string/update" />
+
+    <View
+        android:id="@+id/first"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+    <Button
+        android:id="@+id/alert_btn_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@android:color/transparent"
+        android:text="@string/message" />
+
+    <View
+        android:id="@+id/v_twooo"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+
+    <Button
+        android:id="@+id/alert_btn_case_history"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@android:color/transparent"
+        android:text="@string/case_history" />
+
+    <View
+        android:id="@+id/v_three"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+
+    <Button
+        android:id="@+id/alert_btn_create_notes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@android:color/transparent"
+        android:text="@string/case_notes" />
+
+    <View
+        android:id="@+id/v_four"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+    <Button
+        android:id="@+id/alert_btn_view_notes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@android:color/transparent"
+        android:text="View Case Notes" />
+
+
+    <View
+        android:id="@+id/v_five"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+
+    <Button
+        android:id="@+id/alert_btn_case_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@android:color/transparent"
+        android:text="Send case status" />
+
+
+    <View
+        android:id="@+id/v_six"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+    <Button
+        android:id="@+id/alert_btn_case_decided"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@android:color/transparent"
+        android:text="Mark as decided" />
+
+
+    <View
+        android:id="@+id/v_seven"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+    <Button
+        android:id="@+id/alert_btn_change_court"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@android:color/transparent"
+        android:text="Transfer Court" />
+
+
+    <View
+        android:id="@+id/v_eight"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+
+    <Button
+
+        android:id="@+id/alert_btn_delete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@android:color/transparent"
+        android:paddingLeft="10sp"
+        android:text="@string/delete" />
+
+    <View
+        android:id="@+id/v_nine"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+    <Button
+
+        android:id="@+id/alert_btn_open"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@android:color/transparent"
+        android:paddingLeft="10sp"
+        android:text="Reopen the case" />
+
+
+    <View
+        android:id="@+id/v_two"
+        android:layout_width="match_parent"
+        android:layout_height="0.01dp"
+        android:background="#000" />
+
+    <Button
+
+        android:id="@+id/alert_btn_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@android:color/transparent"
+        android:paddingLeft="10sp"
+        android:text="@string/cancel_" />
+</LinearLayout>
+
+
+
+
+
+
+
+
+

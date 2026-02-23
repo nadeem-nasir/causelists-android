@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/frament_one"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dept_action_bar"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+
+        <RadioGroup
+
+            android:id="@+id/rg_client_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_client_private_client"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/private_client"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/rb_client_cooperate_client"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/corporate_client"
+                android:textSize="16sp" />
+
+
+        </RadioGroup>
+
+
+        <LinearLayout
+
+            android:id="@+id/main_dept"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/et_court_name"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/text_field_field"
+            android:visibility="gone">
+
+
+            <EditText
+                android:id="@+id/et_select_clerck_and_client"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:focusable="false"
+                android:hint="Client name"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+
+
+            <Spinner
+                android:id="@+id/sp_dropdown_clerck_and_clients"
+                android:layout_width="30dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:backgroundTint="@color/text_black"
+
+                />
+        </LinearLayout>
+
+        <AutoCompleteTextView
+            android:id="@+id/act_select_client"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@+id/rg_client_type"
+            android:layout_gravity="center"
+            android:layout_weight="1"
+            android:background="@drawable/text_field_field"
+            android:hint="Client name (Required)"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingLeft="5dp"
+            android:textColorHint="@color/text_black"
+            android:textCursorDrawable="@null"
+            android:textSize="@dimen/login_email_textsize" />
+
+        <LinearLayout
+
+            android:id="@+id/main_dept_name"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/act_select_client"
+            android:layout_marginTop="10dp"
+
+            android:background="@drawable/text_field_field"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+
+            <EditText
+                android:id="@+id/et_select_despt_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:focusable="false"
+                android:hint="Department name (Optional)"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingLeft="@dimen/padding"
+
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+
+            <Spinner
+                android:id="@+id/sp_dropdown_dept_name"
+                android:layout_width="30dp"
+                android:layout_height="50dp"
+                android:layout_marginRight="10dp"
+                android:backgroundTint="@color/text_black"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/clerck_type_container"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/main_dept_name"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/text_field_field">
+
+
+            <EditText
+
+                android:id="@+id/et_select_clerck_type"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:focusable="true"
+                android:hint="Clerk name (Optional)"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingLeft="@dimen/padding"
+
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+
+
+            <Spinner
+                android:id="@+id/sp_dropdown_clerck"
+                android:layout_width="30dp"
+                android:layout_height="50dp"
+                android:layout_marginRight="10dp"
+                android:backgroundTint="@color/text_black" />
+
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_testing_client"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/clerck_type_container"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/add_course_save_button"
+            android:text="Next step"
+            android:textColor="@color/text_white" />
+
+        <ProgressBar
+            android:id="@+id/bp_laoding_clients_and_clerck"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:background="#FFF"
+            android:elevation="5dp"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/circular_progress_bar"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_instruction_heading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/btn_testing_client"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:text="Follow these instructions:"
+            android:textColor="@color/text_black"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/tv_one"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/tv_instruction_heading"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="5dp"
+            android:text="1) First create client if you don’t have client."
+            android:textColor="@color/text_black"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tv_two"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/tv_one"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="5dp"
+            android:text="2) If you want to select court name and clerk then first create from dashboard."
+            android:textColor="@color/text_black"
+            android:textSize="15sp" />
+
+
+        <TextView
+            android:id="@+id/tv_three"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/tv_two"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="5dp"
+            android:text="3) Client and case name are mandatory."
+            android:textColor="@color/text_black"
+            android:textSize="15sp" />
+
+
+        <TextView
+            android:id="@+id/tv_four"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/tv_three"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="5dp"
+            android:text="4) After data entry press next step button."
+            android:textColor="@color/text_black"
+            android:textSize="15sp" />
+
+
+    </RelativeLayout>
+
+
+</ScrollView>

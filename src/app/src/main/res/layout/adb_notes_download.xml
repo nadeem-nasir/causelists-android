@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:elevation="5dp"
+    card_view:cardBackgroundColor="#E60B30"
+    card_view:cardCornerRadius="10dp"
+    card_view:contentPadding="10dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_notes_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notes Description"
+            android:textColor="@color/text_white"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/tv_notes_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/tv_notes_description"
+            android:text="Notes Description"
+            android:textColor="@color/text_white"
+            android:textSize="20sp" />
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/download_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_notes_description"
+            android:layout_marginTop="30dp" />
+
+        <ProgressBar
+            android:id="@+id/bp_city_show"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+
+            android:background="#FFF"
+            android:elevation="5dp"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/circular_progress_bar"
+            android:visibility="gone" />
+
+
+        <Button
+
+            android:id="@+id/btn_delete_image"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_below="@+id/download_image"
+            android:layout_marginTop="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/add_course_save_button"
+            android:text="@string/delet"
+            android:textColor="@color/text_white" />
+
+
+    </RelativeLayout>
+    <!--</LinearLayout>-->
+</android.support.v7.widget.CardView>

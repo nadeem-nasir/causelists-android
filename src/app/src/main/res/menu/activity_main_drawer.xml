@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    tools:showIn="navigation_view">
+
+    <group
+        android:id="@+id/cases"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_cases"
+            android:title="My cases" />
+        <item
+            android:id="@+id/nav_decided_cases"
+            android:title="All decided cases" />
+        <item
+            android:id="@+id/nav_today_cases"
+            android:title="Today cases" />
+        <item
+            android:id="@+id/nav_search_cases"
+
+            android:title="Search cases" />
+
+    </group>
+
+    <group
+        android:id="@+id/clients"
+        android:checkableBehavior="single">
+        <item
+
+            android:id="@+id/nav_clients"
+            android:title="Clients" />
+    </group>
+    <group
+        android:id="@+id/clourts"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_courts"
+            android:title="Courts" />
+    </group>
+</menu>

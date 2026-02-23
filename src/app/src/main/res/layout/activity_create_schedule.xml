@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/dept_action_bar"
+            layout="@layout/main_action_bar" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/main_title_background"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="@dimen/custom_margin_top"
+                android:text="@string/create_schedule"
+                android:textColor="@color/text_white"
+                android:textSize="20sp" />
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/dept_action_bar"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:orientation="vertical">
+
+
+
+
+            <LinearLayout
+                android:id="@+id/main_dept"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@id/et_court_name"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field">
+
+                <EditText
+                    android:id="@+id/et_select_dept_type"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:focusable="false"
+                    android:hint="Select department (Required)"
+                    android:maxLines="1"
+                    android:textColor="@color/text_black"
+                    android:textColorHint="@color/text_black" />
+                <Spinner
+                    android:id="@+id/sp_dropdown_dept_type"
+                    android:layout_width="30dp"
+                    android:layout_height="50dp"
+                    android:layout_marginRight="10dp"
+                    android:backgroundTint="@color/text_black"
+
+                    />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/schudle_type_container"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@id/main_dept"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field">
+
+
+                <EditText
+
+                    android:id="@+id/et_select_schudle_type"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:focusable="false"
+                    android:hint="Select schedule type (Required)"
+                    android:maxLines="1"
+                    android:textColor="@color/text_black"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="20sp" />
+
+
+                <Spinner
+                    android:id="@+id/sp_dropdown_schdule_type"
+                    android:layout_width="30dp"
+                    android:layout_height="50dp"
+                    android:layout_marginRight="10dp"
+                    android:backgroundTint="@color/text_black" />
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_add_schudle"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@+id/schudle_type_container"
+                android:layout_marginTop="10dp"
+
+                android:background="@drawable/add_course_save_button"
+                android:text="@string/add_schedule"
+                android:textColor="@color/text_white" />
+            <ProgressBar
+                android:id="@+id/bp_laoding_schudle"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center_vertical|center_horizontal"
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+    </LinearLayout>
+
+
+</ScrollView>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <include layout="@layout/main_action_bar" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/main_title_background"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/custom_margin_top"
+                android:layout_marginTop="@dimen/custom_margin_top"
+                android:text="@string/text_add_client"
+                android:textColor="@color/text_white"
+                android:textSize="@dimen/twenty_margin" />
+        </RelativeLayout>
+
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/twenty_margin"
+            android:layout_marginLeft="@dimen/twenty_margin"
+            android:layout_marginRight="@dimen/twenty_margin"
+            android:layout_marginTop="@dimen/custom_margin_top"
+            android:orientation="vertical">
+
+            <ProgressBar
+                android:id="@+id/bp_client_show"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center_vertical|center_horizontal"
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <RadioGroup
+
+                    android:id="@+id/rg_client_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_private_client"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/private_client" />
+
+                    <RadioButton
+                        android:id="@+id/rb_cooperate_client"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/corporate_client" />
+
+
+                </RadioGroup>
+
+
+                <EditText
+                    android:id="@+id/et_client_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:textColorHint="@color/text_black"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Client Name"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                     />
+
+
+                <EditText
+                    android:id="@+id/et_client_phone"
+                    android:textColorHint="@color/text_black"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Phone"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp" />
+
+
+                <EditText
+                    android:id="@+id/et_client_second_phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Secon phone if any"
+                    android:textColorHint="@color/text_black"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                    android:textColor="@color/text_black"
+                />
+
+
+                <EditText
+                    android:id="@+id/et_client_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:textColorHint="@color/text_black"
+                    android:hint="Email"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="5dp"
+                    android:textColor="@color/text_black"
+                    />
+
+
+                <EditText
+                    android:id="@+id/et_client_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:textColorHint="@color/text_black"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Address"
+                    android:inputType="text"
+                    android:maxLines="3"
+                    android:paddingLeft="5dp"
+                    android:textColor="@color/text_black"
+                    />
+
+
+                <EditText
+                    android:id="@+id/et_client_desp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:textColorHint="@color/text_black"
+                    android:hint="Description"
+                    android:inputType="text"
+                    android:maxLines="6"
+                    android:paddingLeft="5dp"
+                    android:textColor="@color/text_black"
+                     />
+
+
+                <Button
+                    android:id="@+id/btn_client_save"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/add_course_save_button"
+                    android:text="Save Client "
+                    android:textColor="@color/text_white" />
+
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

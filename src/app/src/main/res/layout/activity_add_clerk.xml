@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <include layout="@layout/main_action_bar" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/main_title_background"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="@dimen/custom_margin_top"
+                android:text="Associate/ Office incharge"
+                android:textColor="@color/text_white"
+                android:textSize="20sp" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/twenty_margin"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="10dp">
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_clerk_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_clerk_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Associate name (Required)"
+                    android:inputType=""
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_clerk_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ti_clerk_name"
+                android:textColorHint="@color/text_black">
+
+
+                <EditText
+                    android:id="@+id/et_clerk_phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Associate number (Required) "
+                    android:inputType="phone"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_clerk_second_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ti_clerk_phone"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_clerk_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="Associate email (Required)"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_clerk_pwd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ti_clerk_second_phone"
+                android:textColorHint="@color/text_black">
+
+                <EditText
+                    android:id="@+id/et_clerk_pwd"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/text_field_field"
+                    android:focusable="false"
+                    android:hint="6 digit password (Required)"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/padding"
+                    android:textColorHint="@color/text_black"
+                    android:textCursorDrawable="@null"
+                    android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+            <android.support.design.widget.TextInputLayout
+                android:id="@+id/ti_clerk_cfm_pwd"
+                android:layout_width="match_parent"
+                android:layout_below="@+id/ti_clerk_pwd"
+                android:layout_height="wrap_content"
+                android:textColorHint="@color/text_black">
+            <EditText
+                android:id="@+id/et_clerk_cfm_pwd"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="Confirm password (Required)"
+                android:inputType="textPassword"
+                android:maxLines="1"
+                android:paddingLeft="@dimen/padding"
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+            </android.support.design.widget.TextInputLayout>
+
+
+            <Button
+                android:id="@+id/btn_clerk_save"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_below="@id/ti_clerk_cfm_pwd"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/add_course_save_button"
+                android:text="Save"
+                android:textColor="@color/text_white" />
+
+            <ProgressBar
+                android:id="@+id/bp_clerck_show"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center_vertical|center_horizontal"
+                android:background="#FFF"
+                android:elevation="5dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/circular_progress_bar"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?><!--<ScrollView --><!--android:layout_height="match_parent"--><!--android:layout_width="match_parent"--><!--&gt;-->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/splash"
+    android:orientation="vertical">
+
+
+    <include layout="@layout/main_action_bar" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/twenty_margin"
+        android:background="@drawable/search_background"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:fontFamily="sans-serif-condensed"
+            android:text="@string/text_cause_search"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/login_email_textsize"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="115dp"
+            android:layout_height="1dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="-10dp"
+            android:background="@android:color/white"
+            android:src="@drawable/search_title_border" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/text_search_tag"
+                android:textColor="@color/text_white"
+                android:textSize="@dimen/twenty_margin"
+
+                />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/search_tag_field"
+                android:cursorVisible="false"
+                android:inputType="text"
+                android:maxLines="1"
+                android:padding="5dp"
+
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/text_date"
+                android:textColor="@color/text_white"
+                android:textSize="@dimen/twenty_margin" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                >
+
+                <EditText
+                    android:id="@+id/start_date"
+                    android:layout_width="140dp"
+                    android:layout_height="50dp"
+                    android:layout_alignParentLeft="true"
+
+                    android:background="@drawable/search_date_select_field"
+                    android:cursorVisible="false"
+                    android:hint="12/10/2017"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:padding="2dp" />
+
+                <TextView
+                    android:id="@+id/between_date"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@id/start_date"
+                    android:layout_marginLeft="2sp"
+                    android:layout_marginRight="2sp"
+                    android:text="to"
+                    android:textColor="@color/text_white"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/end_date"
+                    android:layout_width="140dp"
+                    android:layout_height="50dp"
+                    android:layout_alignParentRight="true"
+                    android:background="@drawable/search_date_select_field"
+                    android:cursorVisible="false"
+                    android:hint="12/10/2017"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:padding="2dp" />
+            </RelativeLayout>
+        </LinearLayout>
+        <Button
+            android:layout_marginTop="16sp"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:text="Search"
+            android:textSize="@dimen/twenty_margin"
+            android:textColor="@color/text_white"
+            android:background="@drawable/update_cause_botton"
+            />
+
+    </LinearLayout>
+
+</LinearLayout><!--</ScrollView>-->

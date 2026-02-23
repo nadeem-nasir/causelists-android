@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:layout_collapseMode="pin"
+    android:padding="0dp"
+
+    >
+
+
+    <ImageButton
+        android:id="@+id/ib_go_back"
+        android:layout_width="@dimen/about_us_menu_height_width"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/aboutus_margin_left"
+        android:background="@null"
+        android:src="@drawable/back_arrow"
+        android:visibility="gone" />
+
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:src="@drawable/inner_logo" />
+
+    <ImageButton
+        android:id="@+id/ib_go_home"
+        android:layout_width="100dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="10dp"
+        android:layout_alignParentRight="true"
+        android:background="@null"
+        android:layout_centerVertical="true"
+        android:src="@drawable/ib_home" />
+
+
+</RelativeLayout>

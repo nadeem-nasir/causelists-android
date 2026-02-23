@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Causelist</string>
+    <string name="email_hint">Email or phone number</string>
+    <string name="signup_email_hint">Email </string>
+    <string name="password_hint">Password</string>
+    <string name="phone_hint">Phone number (Optional)  </string>
+    <string name="text_about_us">About us</string>
+    <string name="text_add_notes">Add note</string>
+    <string name="text_cause_name">Cause name (Title) :</string>
+    <string name="text_add_cause">Add cause</string>
+    <string name="text_add_client">Add client</string>
+    <string name="text_client_name">Client name</string>
+    <string name="text_client_email">Client email</string>
+    <string name="text_client_phone">Client phone</string>
+    <string name="text_client_cause_detail">Client cause detail</string>
+    <string name="text_contact_us">Contact us</string>
+    <string name="text_your_name">Your full name</string>
+    <string name="text_your_email">Your email</string>
+    <string name="text_subject">Subject</string>
+    <string name="text_message">Message</string>
+    <string name="text_update_client">Update client</string>
+    <string name="text_update_cause">Update cause</string>
+    <string name="text_cause_search">Cause search</string>
+    <string name="text_search_tag">Search tag:-</string>
+    <string name="text_date">Date</string>
+
+
+    <string name="failed_msg">Check internet connection</string>
+    <string name="updated_msg">Updated successfully</string>
+    <string name="create_msg">Created successfully</string>
+    <string name="delete_msg"> Deleted successfully</string>
+
+
+    <string name="or_text">-OR-</string>
+    <string name="dummy_text">been the industry\'s standard dummy text ever since the 1500s, when an
+        unknown printer took a galley of type and scrambled it to make a type specimen book
+        . It has survived not only five centuries, but also the leap into electronic
+        typesetting, remaining essentially unchanged. It was popularised in the
+        1960s with the release of Letraset sheets containing Lorem Ipsum passages,
+        and more recently with desktop publishing software like Aldus PageMaker
+        including versions of Lorem Ipsum.</string>
+    <string name="experinces">Experinces</string>
+    <string name="age">Age</string>
+    <string name="text_change_image">Change image</string>
+    <string name="text_name">Name</string>
+    <string name="job_title">Job title</string>
+    <string name="sign_up">Sign up</string>
+    <string name="skip_login">Skip login</string>
+    <string name="login">Login</string>
+    <string name="corporate_client">Corporate client</string>
+    <string name="private_client">Private client</string>
+    <string name="all_client">All client</string>
+    <string name="add_clerk">Add clerk</string>
+    <string name="password">Password</string>
+    <string name="save_clerk">Save clerk</string>
+    <string name="add_court">Add court</string>
+    <string name="save_court">Save court</string>
+    <string name="add_todo">Add todo</string>
+    <string name="city_name">City name</string>
+    <string name="city_sort_id">City sort id</string>
+    <string name="save_city">Save city</string>
+    <string name="text_update_city">Update city name</string>
+    <string name="select_city">Select city</string>
+    <string name="court_name">Court name</string>
+    <string name="clerk_name">Clerk name</string>
+    <string name="my_clercks">My clerks</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_my_test">MyTest</string>
+    <string name="action_settings">Settings</string>
+    <string name="section_format">Hello World from section: %1$d</string>
+    <string name="case_history">Case History</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">cancel</string>
+    <string name="case_notes">Case Notes</string>
+    <string name="title_activity_case_hearing_history">Case hearing history</string>
+    <string name="change_or_transfor_court">Change or transfer court</string>
+    <string name="current_court_name">Current court name (Required)</string>
+    <string name="new_court_name">New court name (Required)</string>
+    <string name="update_city">Update city</string>
+    <string name="department_description">Department description (Optional)</string>
+    <string name="create_schedule">Create schedule</string>
+    <string name="add_schedule">Add schedule</string>
+    <string name="update_court">Update court</string>
+    <string name="public_search">Search</string>
+    <string name="delet">Delete</string>
+    <string name="download">Download</string>
+    <string name="message">Message</string>
+    <string name="cancel_">Cancel</string>
+    <string name="case_status">Send case status</string>
+    <string name="title_activity_after_loign_with_navigation">AfterLoginWithNavigation</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="change_or_transfer_court">transfrr_court</string>
+    <string name="causelist">Cause list</string>
+    <string name="mobile_number">Mobile number (Required)</string>
+    <string name="security_code">Security Code</string>
+    <string name="six_digit_password">Six digit password</string>
+    <string name="signup_confirm_password">Confirm password (Required)</string>
+    <string name="signp_email">Email (Required)</string>
+    <string name="name">Name (Required)</string>
+    <string name="title_activity_view_dept">View Dept</string>
+    <string name="send_notification">Send notification</string>
+    <string name="transfor_court">Transfer court</string>
+    <string name="title_activity_corporate_client">Corporate client</string>
+    <string name="add_dept">Add department</string>
+    <string name="description">Description</string>
+    <string name="contacts">Create contacts</string>
+    <string name="title_activity_admin">Admin</string>
+    <string name="search_title">Search with case title</string>
+</resources>

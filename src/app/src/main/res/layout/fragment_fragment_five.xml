@@ -1,0 +1,86 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frag_5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.causelist.pak.causelistapp.Fragments.CasePayments">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+        <android.support.design.widget.TextInputLayout
+            android:id="@+id/t_op_one"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/text_black">
+
+            <EditText
+
+                android:id="@+id/et_counsel_phone"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="Opposite counsel phone (Optional)"
+                android:inputType="phone"
+                android:maxLines="1"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+        </android.support.design.widget.TextInputLayout>
+
+        <android.support.design.widget.TextInputLayout
+            android:id="@+id/t_op_two"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/t_op_one"
+            android:textColorHint="@color/text_black">
+
+            <EditText
+                android:id="@+id/et_counsel_name"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint=" Opposite counsel name (Optional)"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+        </android.support.design.widget.TextInputLayout>
+
+        <Button
+            android:id="@+id/btn_save_case_detail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@+id/t_op_two"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/add_course_save_button"
+            android:text="Save case "
+            android:textColor="@color/text_white" />
+
+        <ProgressBar
+            android:id="@+id/bp_counsel_show"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:background="#FFF"
+            android:elevation="5dp"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/circular_progress_bar"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+
+</ScrollView>

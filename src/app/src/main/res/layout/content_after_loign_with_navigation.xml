@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_medium"
+    android:orientation="vertical"
+    tools:context="com.causelist.pak.causelistapp.Activity.LoginStuff.SplashActivity">
+
+    <!--<include-->
+        <!--android:id="@+id/test"-->
+        <!--layout="@layout/main_action_bar" />-->
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/rv_after_login"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/test"
+
+
+        />
+
+
+    <!--<GridView-->
+    <!--android:id="@+id/gv_after_login"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="match_parent"-->
+    <!--android:layout_below="@id/test"-->
+    <!--android:layout_marginBottom="30dp"-->
+    <!--android:layout_marginLeft="10dp"-->
+    <!--android:layout_marginRight="10dp"-->
+    <!--android:layout_marginTop="10dp"-->
+    <!--android:columnWidth="90dp"-->
+    <!--android:horizontalSpacing="5dp"-->
+    <!--android:numColumns="3"-->
+    <!--android:verticalSpacing="5dp">-->
+
+
+    <!--</GridView>-->
+
+</RelativeLayout>

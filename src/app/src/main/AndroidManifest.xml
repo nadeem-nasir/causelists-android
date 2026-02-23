@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.causelist.pak.causelistapp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <meta-data
+        android:name="firebase_analytics_collection_deactivated"
+        android:value="true" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/app_icon"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".Activity.LoginStuff.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service android:name=".Activity.FirebaseAppId">
+            <intent-filter>
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />
+            </intent-filter>
+        </service>
+        <service android:name=".Activity.FirebaseMessage">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity android:name=".Activity.LoginStuff.LoginActivity" />
+        <activity android:name=".Activity.myCases.Sms" />
+        <activity android:name=".Activity.LoginStuff.MainDashboardIcon" />
+        <activity android:name=".Activity.PublicDashBoard.PublicSearch" />
+        <activity android:name=".Activity.myCases.DownloadShowNotes" />
+        <activity android:name=".Activity.PublicDashBoard.PublicDashboardIcon" />
+        <activity android:name=".Activity.Todo.CreateTodo" />
+        <activity android:name=".Activity.PublicDashBoard.ContactUs" />
+        <activity android:name=".Activity.Court.CreateCourtActivity" />
+        <activity android:name=".Activity.Clerk.CreateClerck" />
+        <activity android:name=".Activity.Clerk.ShowClerckList" />
+        <activity android:name=".Activity.Clerk.UpdateClerck" />
+        <activity android:name=".Activity.Clients.CreateClient" />
+        <activity android:name=".Activity.PublicDashBoard.LawyerSearch" />
+        <activity android:name=".Activity.LawyersProfile.ShowProfile" />
+        <activity android:name=".Activity.myCases.CreateTodayCase" />
+        <activity android:name=".Activity.myCases.UpdatedTransforCourt" />
+        <activity android:name=".Activity.Clients.ViewScheduleList" />
+        <activity android:name=".Activity.Clients.ShowClientList" />
+        <activity android:name=".Activity.Clients.CreateSechedule" />
+        <activity android:name=".Activity.Clients.CreateDepartment" />
+        <activity android:name=".Activity.Clients.UpdateClient" />
+        <activity android:name=".Activity.Court.ShowCourtList" />
+        <activity android:name=".Activity.Court.UpdateCourt" />
+        <activity android:name=".Activity.Todo.ShowTodoList" />
+        <activity android:name=".Activity.Todo.UpdateTodo" />
+        <activity android:name=".Activity.myCases.ShowTodayCase" />
+        <activity android:name=".Activity.myCases.UpdateTodayCase" />
+        <activity android:name=".Activity.myCases.CaseHistory" />
+        <activity android:name=".Activity.myCases.CaseNotes" />
+        <activity android:name=".Activity.todayCase.TodayCases" />
+        <activity android:name=".Activity.myCases.TransforCourt" />
+        <activity android:name=".Activity.myCases.UpdateClientPendingAmount" />
+        <activity android:name=".Activity.Organization.CreateOrganiztion" />
+        <activity android:name=".Activity.Organization.OrganizationList" />
+        <activity android:name=".Activity.Dashboard.DashboardIcon" />
+        <activity android:name=".Activity.Dashboard.MyCases" />
+        <activity android:name=".Activity.Dashboard.LatestCases" />
+        <activity android:name=".Activity.Dashboard.SensitiveCases" />
+        <activity android:name=".Activity.Dashboard.CorporateClient" />
+        <activity android:name=".Activity.Dashboard.PrivateClient" />
+        <activity android:name=".Activity.Dashboard.ClientWithPendingAmount" />
+        <activity android:name=".Activity.LoginStuff.SignupActivity" />
+        <activity android:name=".Activity.City.AddNewCityActivity" />
+        <activity android:name=".Activity.City.CityListShowActivity" />
+        <activity android:name=".Activity.City.UpdateCityNameActivity" />
+        <activity android:name=".Activity.pendingCases.PendingCaseHistory" />
+        <activity android:name=".Activity.pendingCases.PendingCaseNotes" />
+        <activity android:name=".Activity.pendingCases.PendingDownloadShowNotes" />
+        <activity android:name=".Activity.pendingCases.PendingUpdatedTransforCourt" />
+        <activity android:name=".Activity.todayCase.TodayCaseHistory" />
+        <activity android:name=".Activity.todayCase.TodayCaseNotes" />
+        <activity android:name=".Activity.todayCase.TodayDownloadShowNotes" />
+        <activity android:name=".Activity.todayCase.TodayUpdatedTransforCourt" />
+        //all decided cases
+        <activity android:name=".Activity.decideCases.DecidedCaseHistory" />
+        <activity android:name=".Activity.decideCases.DecidedCaseNotes" />
+        <activity android:name=".Activity.decideCases.DecidedDownloadShowNotes" />
+        <activity android:name=".Activity.decideCases.DecidedUpdatedTransforCourt" />
+
+        <!-- //corporate client -->
+        <activity android:name=".Activity.Corporate_Client.ClientDashboard" />
+        <activity android:name=".Activity.Corporate_Client.AddDepartment" />
+        <activity android:name=".Activity.Corporate_Client.DeptNames" />
+        <activity android:name=".Activity.Corporate_Client.CreateUpdateContact" />
+        <activity android:name=".Activity.Corporate_Client.ViewContacts" />
+        <activity android:name=".Activity.Corporate_Client.ViewCases" />
+        <activity
+            android:name=".Activity.Clients.ViewDept"
+            android:label="@string/title_activity_view_dept"
+            android:theme="@style/AppTheme" />
+        <activity
+            android:name=".Activity.LoginStuff.Admin"
+            android:label="@string/title_activity_admin"
+            android:theme="@style/AppTheme" />
+        <activity android:name=".Activity.pendingCases.PendingCases" />
+        <activity android:name=".Activity.decideCases.DecidedCases"></activity>
+    </application>
+
+</manifest>

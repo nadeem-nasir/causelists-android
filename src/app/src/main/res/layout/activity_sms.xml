@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <include
+            android:id="@+id/sms_heading"
+            layout="@layout/main_action_bar" />
+
+        <TextView
+            android:id="@+id/tv_sms_client_name"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_below="@+id/sms_heading"
+            android:layout_centerHorizontal="true"
+            android:text="client name "
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/et_message_phone_number"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_below="@+id/tv_sms_client_name"
+            android:layout_gravity="center"
+            android:layout_weight="2"
+            android:background="@drawable/text_field_field"
+            android:focusable="false"
+            android:hint="Phone number"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingLeft="5dp"
+            android:textColorHint="@color/text_black"
+            android:textCursorDrawable="@null"
+            android:textSize="@dimen/login_email_textsize" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="#DF102E"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <EditText
+                android:id="@+id/et_message_body"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="2"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="sms body"
+                android:inputType="text"
+                android:maxLines="5"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:paddingStart="10dp"
+                android:textColorHint="@color/text_black"
+                android:textCursorDrawable="@null"
+                android:textSize="@dimen/login_email_textsize" />
+
+            <ImageButton
+                android:id="@+id/ib_send_message"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@drawable/send_sms_icon" />
+        </LinearLayout>
+
+    </RelativeLayout>
+</RelativeLayout>

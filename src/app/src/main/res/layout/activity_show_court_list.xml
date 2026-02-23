@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/main_action_bar"
+            android:id="@+id/main_action"/>
+
+        <RelativeLayout
+            android:layout_below="@id/main_action"
+            android:id="@+id/test"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/main_title_background">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/custom_margin_top"
+                android:layout_marginTop="@dimen/custom_margin_top"
+                android:text="All City"
+                android:textColor="@color/text_white"
+                android:textSize="@dimen/twenty_margin" />
+
+            <ImageButton
+                android:id="@+id/ib_add_new_court"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/add_course" />
+
+
+        </RelativeLayout>
+
+
+        <ProgressBar
+            android:id="@+id/bp_court_list_show"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:background="#FFF"
+            android:elevation="5dp"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/circular_progress_bar"
+            android:visibility="gone" />
+
+
+        <android.support.v7.widget.RecyclerView
+            android:layout_below="@id/test"
+            android:id="@+id/rv_court_list_show"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+           >
+
+        </android.support.v7.widget.RecyclerView>
+
+
+    </RelativeLayout>
+</LinearLayout>

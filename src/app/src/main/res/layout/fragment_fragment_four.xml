@@ -1,0 +1,126 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.causelist.pak.causelistapp.Fragments.CasePayments">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/text_black">
+
+            <EditText
+                android:id="@+id/et_next_date"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="Case next date (Optional)"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textSize="20sp" />
+        </android.support.design.widget.TextInputLayout>
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/text_black">
+
+            <EditText
+                android:id="@+id/et_previous_date"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="Case previous date (Optional)"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textSize="20sp" />
+        </android.support.design.widget.TextInputLayout>
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/text_black">
+
+            <EditText
+                android:id="@+id/et_creation_date"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="Case creation date (Optional)"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textSize="20sp" />
+        </android.support.design.widget.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <RadioGroup
+                android:id="@+id/rg_client_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_not_sensitive_case"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Not Sensitive"
+                    android:textSize="16sp" />
+
+                <RadioButton
+                    android:id="@+id/rb_sensitive_case"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sensitive"
+                    android:textSize="16sp" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/text_black">
+
+            <EditText
+                android:id="@+id/et_reminder_date"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/text_field_field"
+                android:focusable="false"
+                android:hint="Case reminder date (Optional)"
+                android:paddingLeft="5dp"
+                android:textColorHint="@color/text_black"
+                android:textSize="20sp" />
+        </android.support.design.widget.TextInputLayout>
+
+        <Button
+            android:id="@+id/btn_case_events"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/add_course_save_button"
+            android:text="Next step"
+            android:textColor="@color/text_white" />
+
+    </LinearLayout>
+
+
+</ScrollView>

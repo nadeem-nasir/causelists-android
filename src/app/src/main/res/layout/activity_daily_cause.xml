@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+        <include layout="@layout/main_action_bar"/>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/main_title_background"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/custom_margin_top"
+                android:text="Daily Cause List"
+                android:layout_marginTop="@dimen/custom_margin_top"
+                android:textColor="@color/text_white"
+                android:textSize="@dimen/twenty_margin" />
+        </RelativeLayout>
+
+    <GridView
+        android:id="@+id/gv_daily_cause_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#e5e5e5"
+        android:horizontalSpacing="1dp"
+        android:numColumns="6"
+        android:stretchMode="columnWidth"
+        android:verticalSpacing="1dp"
+
+        ></GridView>
+
+
+
+    <!--<TableLayout-->
+        <!--android:layout_width="match_parent"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--android:background="@drawable/my_drawable"-->
+        <!--android:padding="5dp" >-->
+
+        <!--<TableRow-->
+            <!--android:layout_width="wrap_content"-->
+            <!--android:layout_height="wrap_content" >-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/home"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="20dp"-->
+                <!--android:text="Months" />-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/status1"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Number of Visits" />-->
+            <!--<TextView-->
+                <!--android:id="@+id/home1"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Months" />-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/status2"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Number of Visits" />-->
+            <!--<TextView-->
+                <!--android:id="@+id/home2"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Months" />-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/status3"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Number of Visits" />-->
+        <!--</TableRow>-->
+
+
+        <!--<TableRow-->
+            <!--android:layout_width="wrap_content"-->
+            <!--android:layout_height="wrap_content" >-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/home11"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Months" />-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/status12"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Number of Visits" />-->
+            <!--<TextView-->
+                <!--android:id="@+id/home13"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Months" />-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/status24"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Number of Visits" />-->
+            <!--<TextView-->
+                <!--android:id="@+id/home25"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Months" />-->
+
+            <!--<TextView-->
+                <!--android:id="@+id/status36"-->
+                <!--android:layout_width="0dp"-->
+                <!--android:layout_weight="1"-->
+                <!--android:background="@drawable/my_drawable"-->
+                <!--android:gravity="center"-->
+                <!--android:padding="15dp"-->
+                <!--android:text="Number of Visits" />-->
+        <!--</TableRow>-->
+
+
+
+    <!--</TableLayout>-->
+
+
+
+</LinearLayout>
